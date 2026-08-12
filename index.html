@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ZOVO Jordan | متجر زوفو الأردن</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Tahoma, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 22px 16px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 30px;
+      margin-bottom: 7px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #ddd;
+      font-size: 15px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #111, #333);
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    .hero h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: #ddd;
+      line-height: 1.7;
+    }
+
+    .products {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 15px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: 0.25s;
+    }
+
+    .product:hover {
+      transform: translateY(-4px);
+    }
+
+    .product img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-info {
+      padding: 18px;
+    }
+
+    .product h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .product p {
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .whatsapp {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .whatsapp:hover {
+      background: #1ebe5d;
+    }
+
+    .contact {
+      text-align: center;
+      padding: 45px 20px;
+      background: white;
+      margin-top: 25px;
+    }
+
+    .contact h2 {
+      font-size: 25px;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 22px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 800px) {
+      .products {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .product img {
+        height: 230px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header h1 {
+        font-size: 25px;
+      }
+
+      .hero h2 {
+        font-size: 25px;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .product img {
+        height: 330px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>ZOVO JORDAN</h1>
+    <p>متجر زوفو الأردن</p>
+  </header>
+
+  <section class="hero">
+    <h2>أهلاً وسهلاً في ZOVO Jordan 🇯🇴</h2>
+    <p>
+      اكتشف منتجاتنا واختر المنتج الذي يعجبك<br>
+      وللطلب تواصل معنا مباشرة عبر واتساب
+    </p>
+  </section>
+
+  <section class="products">
+
+    <div class="product">
+      <img src="IMG_6903.jpeg" alt="منتج ZOVO">
+      <div class="product-info">
+        <h3>منتج ZOVO 1</h3>
+        <p>للطلب والاستفسار تواصل معنا</p>
+        <a class="whatsapp"
+           href="https://wa.me/962790576593?text=مرحباً%20أريد%20طلب%20منتج%20ZOVO%201"
+           target="_blank">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="IMG_6902.jpeg" alt="منتج ZOVO">
+      <div class="product-info">
+        <h3>منتج ZOVO 2</h3>
+        <p>للطلب والاستفسار تواصل معنا</p>
+        <a class="whatsapp"
+           href="https://wa.me/962790576593?text=مرحباً%20أريد%20طلب%20منتج%20ZOVO%202"
+           target="_blank">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="IMG_6901.jpeg" alt="منتج ZOVO">
+      <div class="product-info">
+        <h3>منتج ZOVO 3</h3>
+        <p>للطلب والاستفسار تواصل معنا</p>
+        <a class="whatsapp"
+           href="https://wa.me/962790576593?text=مرحباً%20أريد%20طلب%20منتج%20ZOVO%203"
+           target="_blank">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="IMG_6889.jpeg" alt="منتج ZOVO">
+      <div class="product-info">
+        <h3>منتج ZOVO 4</h3>
+        <p>للطلب والاستفسار تواصل معنا</p>
+        <a class="whatsapp"
+           href="https://wa.me/962790576593?text=مرحباً%20أريد%20طلب%20منتج%20ZOVO%204"
+           target="_blank">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="IMG_6887.jpeg" alt="منتج ZOVO">
+      <div class="product-info">
+        <h3>منتج ZOVO 5</h3>
+        <p>للطلب والاستفسار تواصل معنا</p>
+        <a class="whatsapp"
+           href="https://wa.me/962790576593?text=مرحباً%20أريد%20طلب%20منتج%20ZOVO%205"
+           target="_blank">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="IMG_6886.jpeg" alt="منتج ZOVO">
+      <div class="product-info">
+        <h3>منتج ZOVO 6</h3>
+        <p>للطلب والاستفسار تواصل معنا</p>
+        <a class="whatsapp"
+           href="https://wa.me/962790576593?text=مرحباً%20أريد%20طلب%20منتج%20ZOVO%206"
+           target="_blank">
+          اطلب عبر واتساب
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="contact">
+    <h2>جاهز للطلب؟ 📱</h2>
+    <p>اضغط على الزر وتواصل معنا مباشرة على واتساب</p>
+
+    <a class="whatsapp"
+       href="https://wa.me/962790576593?text=مرحباً%20ZOVO%20Jordan"
+       target="_blank">
+      تواصل معنا على واتساب
+    </a>
+  </section>
+
+  <footer>
+    © 2026 ZOVO Jordan - جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
